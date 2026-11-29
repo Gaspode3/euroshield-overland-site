@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#445500">
 <title>EuroShield Overland</title>
 <meta name="description" content="EuroShield Overland — overland-експедиції, підтримка та спільнота для військових і ветеранів.">
 <link rel="icon" type="image/svg+xml" href="../media/logo.svg">
@@ -129,6 +130,10 @@ section.alt{background:var(--tan-light)}
 .product .info{padding:16px}
 .price{font:600 1.2rem Oswald,sans-serif;color:var(--olive);margin:4px 0 12px}
 .note{background:#fff8e6;border:1px dashed var(--sand);border-radius:6px;padding:12px 16px;font-size:.9rem;color:#6b5420;margin-top:20px}
+.note.ok{background:#e9f0d8;border:1px solid var(--olive);color:var(--olive-dark)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.page-head h1{overflow-wrap:break-word}
+.prose{max-width:760px}.prose h3{margin:28px 0 8px}.prose h3:first-child{margin-top:0}.prose p,.prose li{margin-bottom:10px}.prose ul{padding-left:22px;margin-bottom:10px}
 .contact-list{list-style:none;display:grid;gap:12px}
 .contact-list li{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .contact-list b{font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em}
@@ -395,6 +400,7 @@ footer h4{font:600 .9rem Oswald,sans-serif;text-transform:uppercase;letter-spaci
         <p>Лише основне — решту ми зберемо пізніше, особисто або телефоном.</p>
         <!-- FORM ENDPOINT: замініть на URL сервісу форм (напр. Formspree/Web3Forms/Netlify Forms) -->
         <form class="form" action="#" method="post" data-form="apply">
+<div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
           <div><label for="ap-name">Ім'я</label><input id="ap-name" name="name" type="text" autocomplete="name" required></div>
           <div><label for="ap-email">Email</label><input id="ap-email" name="email" type="email" autocomplete="email" required></div>
           <div><label for="ap-phone">Телефон <small>(необов'язково)</small></label><input id="ap-phone" name="phone" type="tel" autocomplete="tel"></div>
@@ -468,6 +474,7 @@ footer h4{font:600 .9rem Oswald,sans-serif;text-transform:uppercase;letter-spaci
       <p>Розкажіть, що вам потрібно, і ми з вами зв'яжемося.</p>
       <!-- FORM ENDPOINT: замініть на URL сервісу форм (напр. Formspree/Web3Forms/Netlify Forms) -->
       <form class="form" action="#" method="post" data-form="special">
+<div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
         <div><label for="sp-name">Ім'я</label><input id="sp-name" name="name" type="text" autocomplete="name" required></div>
         <div><label for="sp-email">Email</label><input id="sp-email" name="email" type="email" autocomplete="email" required></div>
         <div><label for="sp-request">Запит</label><textarea id="sp-request" name="request" required></textarea></div>
@@ -516,6 +523,7 @@ footer h4{font:600 .9rem Oswald,sans-serif;text-transform:uppercase;letter-spaci
     <h2>Напишіть нам</h2>
     <!-- FORM ENDPOINT: замініть на URL сервісу форм (напр. Formspree/Web3Forms/Netlify Forms) -->
     <form class="form" action="#" method="post" data-form="contact">
+<div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
       <div><label for="ct-name">Ім'я</label><input id="ct-name" name="name" type="text" autocomplete="name" required></div>
       <div><label for="ct-email">Email</label><input id="ct-email" name="email" type="email" autocomplete="email" required></div>
       <div><label for="ct-subject">Тема</label><input id="ct-subject" name="subject" type="text" required></div>
@@ -527,6 +535,35 @@ footer h4{font:600 .9rem Oswald,sans-serif;text-transform:uppercase;letter-spaci
 
 </main>
 
+<div class="page" id="privacy">
+  <!-- ЧЕРНЕТКА: правління має затвердити цей текст до запуску. Вкажіть дату нижче. -->
+  <div class="page-head"><div class="wrap"><h1 style="font-size:clamp(1.4rem,6.5vw,2.6rem)">Конфіденційність</h1><p>Як ми поводимося з вашою інформацією. Останнє оновлення: [дата].</p></div></div>
+  <section class="block"><div class="wrap prose">
+    <h3>Хто ми</h3>
+    <p>EuroShield Overland ведуть ESO USA, неприбуткова корпорація у США, разом із благодійним фондом в Україні (повні назви й реєстраційні дані вказано внизу сторінки). Зв'язатися з нами можна через <a href="#contact">сторінку контактів</a>.</p>
+    <h3>Що ми збираємо</h3>
+    <ul>
+      <li><b>Форма заявки:</b> ім'я, email, необов'язково телефон, бажаний спосіб зв'язку та відповідь, чи ви військовий, ветеран або член родини. Медичних чи службових даних ми онлайн не просимо. Будь ласка, не надсилайте їх через форму.</li>
+      <li><b>Форма контактів і запити на спеціальні послуги:</b> ім'я, email і повідомлення чи запит, який ви напишете.</li>
+      <li><b>Донати:</b> платежі проводять платіжні сервіси, як-от Donorbox, PayPal і Stripe. Ми ніколи не бачимо й не зберігаємо номер вашої картки. Ми отримуємо ім'я, email і суму, щоб надіслати квитанцію та вести облік донатів.</li>
+      <li><b>Мерч:</b> замовлення виконує сервіс друку на вимогу, який отримує ім'я та адресу, потрібні для доставки.</li>
+      <li><b>Члени:</b> члени долучаються до нашого закритого сервера в Discord. Акаунтом керує Discord. Ми бачимо ваш нікнейм у Discord і ваш рівень.</li>
+    </ul>
+    <h3>Навіщо ми це використовуємо</h3>
+    <p>Щоб відповісти вам, розглянути заявки, надіслати квитанції про донат, відправити замовлення й вести членство. Там, де діє регламент ЄС GDPR, ми спираємося на вашу згоду (коли ви надсилаєте форму), на потребу виконати ваш запит чи замовлення та на наш юридичний обов'язок зберігати облік донатів.</p>
+    <h3>Хто це бачить</h3>
+    <p>Члени нашого правління, які розглядають заявки й повідомлення, та сервіси, на яких працює сайт: сервіс форм, платіжні сервіси, сервіс друку на вимогу, Discord і хостинг. Ми не продаємо вашу інформацію.</p>
+    <h3>Де це обробляється</h3>
+    <p>У США та Україні, а також там, де працюють наші постачальники послуг. Сайт завантажує шрифти з Google Fonts, тому під час відкриття сторінки ваша IP-адреса передається Google. Наразі сайт не використовує cookies і аналітику. Якщо це зміниться, ми оновимо цю сторінку.</p>
+    <h3>Як довго ми це зберігаємо</h3>
+    <p>Лише доти, доки це потрібно для описаної мети. Облік донатів зберігається стільки, скільки вимагає податкове законодавство.</p>
+    <h3>Ваші права</h3>
+    <p>Ви можете попросити показати, яку інформацію про вас ми маємо, виправити її, видалити або припинити її використання. Якщо ви давали згоду, її можна відкликати будь-коли. Напишіть нам через <a href="#contact">сторінку контактів</a>.</p>
+    <h3>Зміни</h3>
+    <p>Якщо ми змінимо цю політику, нова версія з'явиться на цій сторінці, а дату вгорі буде оновлено.</p>
+  </div></section>
+</div>
+
 <footer>
   <div class="wrap">
     <div class="fgrid">
@@ -536,7 +573,7 @@ footer h4{font:600 .9rem Oswald,sans-serif;text-transform:uppercase;letter-spaci
         <div class="btns" style="margin-top:16px"><a class="btn primary" href="#donate">Підтримати</a></div>
       </div>
       <!-- Посилання на Спонсорів і Відгуки приховано, доки немає контенту -->
-      <div><h4>Про нас</h4><ul><li><a href="#who">Хто ми</a></li><li><a href="#what">Що ми робимо</a></li><li><a href="#associates">Партнери</a></li></ul></div>
+      <div><h4>Про нас</h4><ul><li><a href="#who">Хто ми</a></li><li><a href="#what">Що ми робимо</a></li><li><a href="#associates">Партнери</a></li><li><a href="#privacy">Політика конфіденційності</a></li></ul></div>
       <div><h4>Долучайтеся</h4><ul><li><a href="#apply">Як подати заявку</a></li><li><a href="#donate">Як задонатити</a></li><li><a href="#shop">Мерч</a></li><li><a href="#members">Для членів</a></li><li><a href="#contact">Контакти</a></li></ul></div>
     </div>
     <div class="copy">© <span id="yr"></span> EuroShield Overland. ESO USA — неприбуткова корпорація, EIN [номер] · [назва благодійного фонду в Україні], реєстраційний № [номер]</div>
@@ -570,19 +607,28 @@ footer h4{font:600 .9rem Oswald,sans-serif;text-transform:uppercase;letter-spaci
   var v = document.querySelector('.hero video');
   v.addEventListener('error', function(){ v.style.display='none'; }, true);
 
-  // Forms: while action="#" (no form service connected yet), show a demo note instead of submitting
+  // Forms: with action="#" (no form service connected yet) show a demo note.
+  // Once a real endpoint is set in action="...", the form is sent in the background and a thank-you note is shown.
   document.querySelectorAll('form[data-form]').forEach(function(f){
     f.addEventListener('submit', function(e){
-      if(f.getAttribute('action') !== '#') return;
       e.preventDefault();
       var msg = f.querySelector('.form-msg');
       if(!msg){
         msg = document.createElement('p');
-        msg.className = 'note form-msg';
         msg.setAttribute('role', 'status');
         f.appendChild(msg);
       }
-      msg.textContent = 'Форму ще не підключено (демо)';
+      function say(t, ok){ msg.className = 'note form-msg' + (ok ? ' ok' : ''); msg.textContent = t; }
+      var trap = f.querySelector('input[name="company"]');
+      if(trap && trap.value) return; // spam bot filled the hidden field
+      var action = f.getAttribute('action');
+      if(action === '#'){ say('Форму ще не підключено (демо)'); return; }
+      var btn = f.querySelector('button[type="submit"]');
+      if(btn) btn.disabled = true;
+      fetch(action, {method: 'POST', body: new FormData(f), headers: {'Accept': 'application/json'}})
+        .then(function(r){ if(!r.ok) throw new Error(r.status); f.reset(); say('Дякуємо. Ми отримали ваше повідомлення й зв\'яжемося з вами.', true); })
+        .catch(function(){ say('Щось пішло не так. Спробуйте ще раз або напишіть нам на пошту.'); })
+        .then(function(){ if(btn) btn.disabled = false; });
     });
   });
 

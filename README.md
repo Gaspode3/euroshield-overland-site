@@ -40,6 +40,23 @@ White text on orange is too low-contrast, so orange buttons use dark text.
 The official logo is `media/logo.svg` (cropped to the shield); it is used in the
 header and as the browser-tab icon. To replace it, overwrite that file.
 
+## What is still unfilled
+
+Run `./tools/check-placeholders.sh` from the repo root. It lists the fields left
+in [square brackets], links that still point to `#`, forms that are not
+connected, and missing media files (for example `media/hero.mp4`). The hidden
+Sponsors and Testimonials pages are ignored. It exits with 0 when nothing is
+left, so it can be used as a last check before launch.
+
+## Privacy policy
+
+The `#privacy` page (linked from the footer) is a **draft that the board must
+approve** before launch; set the "Last updated" date. It says the site loads
+fonts from Google Fonts, which shares visitors' IP addresses with Google. If the
+fonts are later self-hosted (download them into `media/` or `fonts/` and point
+the CSS there), remove that sentence. If analytics or cookies are added, update
+the page too.
+
 ## Hidden pages: Sponsors and Testimonials
 
 There is no content for these pages yet, so they are removed from the header
@@ -65,7 +82,11 @@ Do the same with `#testimonials` ("Letters from the road").
    each form has `action="#"` and, until that changes, shows
    "Form not connected yet (demo)" instead of sending. Set `action` to a form
    service URL (Formspree, Web3Forms, Netlify Forms, or the website builder's
-   own forms). Look for the `FORM ENDPOINT` comments.
+   own forms). Look for the `FORM ENDPOINT` comments. Once `action` is a real
+   URL, the page sends the form in the background (a `fetch` POST that asks for a
+   JSON reply, which Formspree and Web3Forms support) and shows a thank-you or
+   error note; each form also has a hidden "company" field that works as a spam
+   trap. The messages are in the `<script>` at the bottom of each file.
 2. **Donations** are received mostly by **ESO USA** (the US nonprofit; bank
    account and PayPal already exist). Replace the "[Donate online — Donorbox
    link]" and PayPal buttons with real links, and fill in ESO USA's bank details.

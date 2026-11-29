@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#445500">
 <title>EuroShield Overland</title>
 <meta name="description" content="EuroShield Overland — overland expeditions, connection and support for soldiers and veterans.">
 <link rel="icon" type="image/svg+xml" href="media/logo.svg">
@@ -129,6 +130,10 @@ section.alt{background:var(--tan-light)}
 .product .info{padding:16px}
 .price{font:600 1.2rem Oswald,sans-serif;color:var(--olive);margin:4px 0 12px}
 .note{background:#fff8e6;border:1px dashed var(--sand);border-radius:6px;padding:12px 16px;font-size:.9rem;color:#6b5420;margin-top:20px}
+.note.ok{background:#e9f0d8;border:1px solid var(--olive);color:var(--olive-dark)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.page-head h1{overflow-wrap:break-word}
+.prose{max-width:760px}.prose h3{margin:28px 0 8px}.prose h3:first-child{margin-top:0}.prose p,.prose li{margin-bottom:10px}.prose ul{padding-left:22px;margin-bottom:10px}
 .contact-list{list-style:none;display:grid;gap:12px}
 .contact-list li{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .contact-list b{font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em}
@@ -395,6 +400,7 @@ footer h4{font:600 .9rem Oswald,sans-serif;text-transform:uppercase;letter-spaci
         <p>Just the basics — we'll collect everything else later, in person or by phone.</p>
         <!-- FORM ENDPOINT: replace with form service URL (e.g. Formspree/Web3Forms/Netlify Forms) -->
         <form class="form" action="#" method="post" data-form="apply">
+<div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
           <div><label for="ap-name">Name</label><input id="ap-name" name="name" type="text" autocomplete="name" required></div>
           <div><label for="ap-email">Email</label><input id="ap-email" name="email" type="email" autocomplete="email" required></div>
           <div><label for="ap-phone">Phone <small>(optional)</small></label><input id="ap-phone" name="phone" type="tel" autocomplete="tel"></div>
@@ -468,6 +474,7 @@ footer h4{font:600 .9rem Oswald,sans-serif;text-transform:uppercase;letter-spaci
       <p>Tell us what you need and we'll get back to you.</p>
       <!-- FORM ENDPOINT: replace with form service URL (e.g. Formspree/Web3Forms/Netlify Forms) -->
       <form class="form" action="#" method="post" data-form="special">
+<div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
         <div><label for="sp-name">Name</label><input id="sp-name" name="name" type="text" autocomplete="name" required></div>
         <div><label for="sp-email">Email</label><input id="sp-email" name="email" type="email" autocomplete="email" required></div>
         <div><label for="sp-request">Request</label><textarea id="sp-request" name="request" required></textarea></div>
@@ -516,6 +523,7 @@ footer h4{font:600 .9rem Oswald,sans-serif;text-transform:uppercase;letter-spaci
     <h2>Send us a message</h2>
     <!-- FORM ENDPOINT: replace with form service URL (e.g. Formspree/Web3Forms/Netlify Forms) -->
     <form class="form" action="#" method="post" data-form="contact">
+<div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
       <div><label for="ct-name">Name</label><input id="ct-name" name="name" type="text" autocomplete="name" required></div>
       <div><label for="ct-email">Email</label><input id="ct-email" name="email" type="email" autocomplete="email" required></div>
       <div><label for="ct-subject">Subject</label><input id="ct-subject" name="subject" type="text" required></div>
@@ -527,6 +535,35 @@ footer h4{font:600 .9rem Oswald,sans-serif;text-transform:uppercase;letter-spaci
 
 </main>
 
+<div class="page" id="privacy">
+  <!-- DRAFT: the board must approve this text before launch. Fill in the date below. -->
+  <div class="page-head"><div class="wrap"><h1>Privacy policy</h1><p>How we handle your information. Last updated: [date].</p></div></div>
+  <section class="block"><div class="wrap prose">
+    <h3>Who we are</h3>
+    <p>EuroShield Overland is run by ESO USA, a nonprofit corporation in the United States, together with a charitable foundation in Ukraine (full names and registration details are in the page footer). You can reach us through the <a href="#contact">contact page</a>.</p>
+    <h3>What we collect</h3>
+    <ul>
+      <li><b>Application form:</b> your name, email, optional phone number, preferred contact method, and whether you are a soldier, veteran or family member of one. We do not ask for medical or service details online. Please do not send them through the form.</li>
+      <li><b>Contact form and special-service requests:</b> your name, email, and the message or request you write.</li>
+      <li><b>Donations:</b> payments are handled by payment providers such as Donorbox, PayPal and Stripe. We never see or store your card number. We receive your name, email and the amount so we can send a receipt and keep donation records.</li>
+      <li><b>Merchandise:</b> orders are handled by a print-on-demand provider, who receives the name and address needed to ship your order.</li>
+      <li><b>Members:</b> members join our private Discord server. Discord manages the account. We see your Discord username and your tier.</li>
+    </ul>
+    <h3>Why we use it</h3>
+    <p>To answer you, review applications, issue donation receipts, ship orders and manage membership. Where the EU GDPR applies, we rely on your consent (when you submit a form), on the need to fulfil your request or order, and on our legal duty to keep donation records.</p>
+    <h3>Who sees it</h3>
+    <p>Our board members who review applications and messages, and the services we use to run the site: the form service, payment providers, the print-on-demand provider, Discord and our web host. We do not sell your information.</p>
+    <h3>Where it is processed</h3>
+    <p>In the United States and Ukraine, and wherever our service providers operate. This site loads its fonts from Google Fonts, so your IP address is shared with Google when a page loads. The site does not currently use cookies or analytics. If that changes, we will update this page.</p>
+    <h3>How long we keep it</h3>
+    <p>Only as long as we need it for the purpose above. Donation records are kept for as long as tax law requires.</p>
+    <h3>Your rights</h3>
+    <p>You can ask us to show you the information we hold about you, correct it, delete it, or stop using it. Where you gave consent, you can withdraw it at any time. Contact us through the <a href="#contact">contact page</a>.</p>
+    <h3>Changes</h3>
+    <p>If we change this policy, we will post the new version on this page and update the date at the top.</p>
+  </div></section>
+</div>
+
 <footer>
   <div class="wrap">
     <div class="fgrid">
@@ -536,7 +573,7 @@ footer h4{font:600 .9rem Oswald,sans-serif;text-transform:uppercase;letter-spaci
         <div class="btns" style="margin-top:16px"><a class="btn primary" href="#donate">Donate</a></div>
       </div>
       <!-- Sponsors and Testimonials links hidden until there is content -->
-      <div><h4>About</h4><ul><li><a href="#who">Who we are</a></li><li><a href="#what">What we do</a></li><li><a href="#associates">Associate links</a></li></ul></div>
+      <div><h4>About</h4><ul><li><a href="#who">Who we are</a></li><li><a href="#what">What we do</a></li><li><a href="#associates">Associate links</a></li><li><a href="#privacy">Privacy policy</a></li></ul></div>
       <div><h4>Get involved</h4><ul><li><a href="#apply">How to apply</a></li><li><a href="#donate">How to donate</a></li><li><a href="#shop">Merchandise</a></li><li><a href="#members">Members only</a></li><li><a href="#contact">Contact us</a></li></ul></div>
     </div>
     <div class="copy">© <span id="yr"></span> EuroShield Overland. ESO USA — nonprofit corporation, EIN [number] · [Ukrainian charitable foundation name], registration No. [number]</div>
@@ -570,19 +607,28 @@ footer h4{font:600 .9rem Oswald,sans-serif;text-transform:uppercase;letter-spaci
   var v = document.querySelector('.hero video');
   v.addEventListener('error', function(){ v.style.display='none'; }, true);
 
-  // Forms: while action="#" (no form service connected yet), show a demo note instead of submitting
+  // Forms: with action="#" (no form service connected yet) show a demo note.
+  // Once a real endpoint is set in action="...", the form is sent in the background and a thank-you note is shown.
   document.querySelectorAll('form[data-form]').forEach(function(f){
     f.addEventListener('submit', function(e){
-      if(f.getAttribute('action') !== '#') return;
       e.preventDefault();
       var msg = f.querySelector('.form-msg');
       if(!msg){
         msg = document.createElement('p');
-        msg.className = 'note form-msg';
         msg.setAttribute('role', 'status');
         f.appendChild(msg);
       }
-      msg.textContent = 'Form not connected yet (demo)';
+      function say(t, ok){ msg.className = 'note form-msg' + (ok ? ' ok' : ''); msg.textContent = t; }
+      var trap = f.querySelector('input[name="company"]');
+      if(trap && trap.value) return; // spam bot filled the hidden field
+      var action = f.getAttribute('action');
+      if(action === '#'){ say('Form not connected yet (demo)'); return; }
+      var btn = f.querySelector('button[type="submit"]');
+      if(btn) btn.disabled = true;
+      fetch(action, {method: 'POST', body: new FormData(f), headers: {'Accept': 'application/json'}})
+        .then(function(r){ if(!r.ok) throw new Error(r.status); f.reset(); say('Thank you. We have received your message and will be in touch.', true); })
+        .catch(function(){ say('Something went wrong. Please try again, or contact us by email.'); })
+        .then(function(){ if(btn) btn.disabled = false; });
     });
   });
 
